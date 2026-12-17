@@ -36,6 +36,7 @@
 | [0704-binary-search](https://github.com/ravishankartech/DSA-Practice/tree/master/0704-binary-search) |
 | [0766-toeplitz-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/ravishankartech/DSA-Practice/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/ravishankartech/DSA-Practice/tree/master/0883-projection-area-of-3d-shapes) |
 | [0905-sort-array-by-parity](https://github.com/ravishankartech/DSA-Practice/tree/master/0905-sort-array-by-parity) |
 | [0941-valid-mountain-array](https://github.com/ravishankartech/DSA-Practice/tree/master/0941-valid-mountain-array) |
@@ -116,6 +117,7 @@
 | [0566-reshape-the-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0766-toeplitz-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/ravishankartech/DSA-Practice/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0867-transpose-matrix) |
 | [0883-projection-area-of-3d-shapes](https://github.com/ravishankartech/DSA-Practice/tree/master/0883-projection-area-of-3d-shapes) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1572-matrix-diagonal-sum](https://github.com/ravishankartech/DSA-Practice/tree/master/1572-matrix-diagonal-sum) |
@@ -170,6 +172,7 @@
 | [0054-spiral-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0054-spiral-matrix) |
 | [0566-reshape-the-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0832-flipping-an-image](https://github.com/ravishankartech/DSA-Practice/tree/master/0832-flipping-an-image) |
+| [0867-transpose-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0867-transpose-matrix) |
 ## Divide and Conquer
 |  |
 | ------- |
