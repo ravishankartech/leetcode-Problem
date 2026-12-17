@@ -30,6 +30,7 @@
 | [0169-majority-element](https://github.com/ravishankartech/DSA-Practice/tree/master/0169-majority-element) |
 | [0283-move-zeroes](https://github.com/ravishankartech/DSA-Practice/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/ravishankartech/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
+| [0414-third-maximum-number](https://github.com/ravishankartech/DSA-Practice/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/ravishankartech/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0566-reshape-the-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0704-binary-search](https://github.com/ravishankartech/DSA-Practice/tree/master/0704-binary-search) |
@@ -100,6 +101,7 @@
 | [0075-sort-colors](https://github.com/ravishankartech/DSA-Practice/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/ravishankartech/DSA-Practice/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/ravishankartech/DSA-Practice/tree/master/0242-valid-anagram) |
+| [0414-third-maximum-number](https://github.com/ravishankartech/DSA-Practice/tree/master/0414-third-maximum-number) |
 | [0905-sort-array-by-parity](https://github.com/ravishankartech/DSA-Practice/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/ravishankartech/DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/ravishankartech/DSA-Practice/tree/master/1051-height-checker) |
