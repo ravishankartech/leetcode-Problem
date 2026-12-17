@@ -34,6 +34,7 @@
 | [0485-max-consecutive-ones](https://github.com/ravishankartech/DSA-Practice/tree/master/0485-max-consecutive-ones) |
 | [0566-reshape-the-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0566-reshape-the-matrix) |
 | [0704-binary-search](https://github.com/ravishankartech/DSA-Practice/tree/master/0704-binary-search) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/ravishankartech/DSA-Practice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0766-toeplitz-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0766-toeplitz-matrix) |
 | [0832-flipping-an-image](https://github.com/ravishankartech/DSA-Practice/tree/master/0832-flipping-an-image) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ravishankartech/DSA-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
@@ -73,6 +74,7 @@
 | [0074-search-a-2d-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/0074-search-a-2d-matrix) |
 | [0287-find-the-duplicate-number](https://github.com/ravishankartech/DSA-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/ravishankartech/DSA-Practice/tree/master/0704-binary-search) |
+| [0744-find-smallest-letter-greater-than-target](https://github.com/ravishankartech/DSA-Practice/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/ravishankartech/DSA-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Bit Manipulation
