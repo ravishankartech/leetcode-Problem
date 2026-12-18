@@ -44,6 +44,7 @@
 | [0941-valid-mountain-array](https://github.com/ravishankartech/DSA-Practice/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/ravishankartech/DSA-Practice/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/ravishankartech/DSA-Practice/tree/master/1051-height-checker) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/ravishankartech/DSA-Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/ravishankartech/DSA-Practice/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/ravishankartech/DSA-Practice/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1480-running-sum-of-1d-array](https://github.com/ravishankartech/DSA-Practice/tree/master/1480-running-sum-of-1d-array) |
@@ -157,6 +158,7 @@
 | [0048-rotate-image](https://github.com/ravishankartech/DSA-Practice/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/ravishankartech/DSA-Practice/tree/master/0066-plus-one) |
 | [0883-projection-area-of-3d-shapes](https://github.com/ravishankartech/DSA-Practice/tree/master/0883-projection-area-of-3d-shapes) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/ravishankartech/DSA-Practice/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Depth-First Search
 |  |
 | ------- |
